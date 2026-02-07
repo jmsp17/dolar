@@ -1,0 +1,210 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.3">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="es-VE"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Calculadora de Divisas Pro | Lite&lt;/title&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Inter', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>min-height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #f1f5f9;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.app-container { width: 100%; max-width: 600px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(145deg, rgba(30, 41, 59, 0.95), rgba(15, 23, 42, 0.95));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>backdrop-filter: blur(12px);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 1.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid rgba(255, 255, 255, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card::before {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(90deg, #3b82f6, #8b5cf6, #10b981);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.input-field-small {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(15, 23, 42, 0.8);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 2px solid rgba(59, 130, 246, 0.5);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #60a5fa;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.result-value {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 800;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(15, 23, 42, 0.9);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 2px solid rgba(59, 130, 246, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #34d399;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex; align-items: center; justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.label-text {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.9rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #93c5fd;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 0.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.copy-btn {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(59, 130, 246, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: none; color: #93c5fd;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-left: 0.75rem; padding: 0.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 0.5rem; cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.loading-skeleton {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 4rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(90deg, #1e293b 25%, #334155 50%, #1e293b 75%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-size: 200% 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: skeleton-loading 1.5s infinite;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes skeleton-loading {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>0% { background-position: 200% 0; }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>100% { background-position: -200% 0; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="app-container space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;header class="text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 class="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-emerald-400"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Calculadora de Divisas</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p id="datetime" class="text-xs text-gray-400 mt-2"&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="grid grid-cols-1 md:grid-cols-2 gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card !mt-0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label class="label-text"&gt;Dólar BCV (VES)&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="bcv-val" class="result-value text-blue-400"&gt;---&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card !mt-0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label class="label-text"&gt;Dólar Binance (VES)&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="binance-val" class="result-value text-orange-400"&gt;---&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3 class="label-text text-center text-lg mb-4"&gt;Conversor USD ↔ VES&lt;/h3&gt;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="space-y-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;label class="text-xs text-gray-400"&gt;Monto en Dólares ($)&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;input type="number" id="inputUSD" placeholder="0.00" class="input-field-small"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex justify-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;i class="fas fa-exchange-alt text-gray-500 rotate-90 md:rotate-0"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;label class="text-xs text-gray-400"&gt;Equivalente en Bolívares (Bs.)&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="result-value"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span id="resultVES"&gt;0.00&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button onclick="copyToClipboard('resultVES')" class="copy-btn"&gt;&lt;i class="fas fa-copy"&gt;&lt;/i&gt;&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="mt-4 flex justify-center gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label class="flex items-center space-x-2 text-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;input type="radio" name="tasa" value="bcv" checked onchange="calcular()"&gt; &lt;span&gt;BCV&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label class="flex items-center space-x-2 text-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;input type="radio" name="tasa" value="binance" onchange="calcular()"&gt; &lt;span&gt;Binance&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;footer class="text-center text-[10px] text-gray-500 mt-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p&gt;© 2026 CalculadoraDeDivisa.com - Tasas en tiempo real&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/footer&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Variables globales para las tasas</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let rates = { bcv: 0, binance: 0 };</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Función para obtener tasas (Simulación de Fetch a tu API o Backend)</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Nota: Para producción, aquí deberías llamar a tu endpoint real.</p>
+<p class="p1"><span class="Apple-converted-space">    </span>async function fetchRates() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>try {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Aquí iría tu fetch: const response = await fetch('tu-api-url');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Simulamos datos para el ejemplo:</p>
+<p class="p1"><span class="Apple-converted-space">            </span>rates.bcv = 36.45; // Ejemplo</p>
+<p class="p1"><span class="Apple-converted-space">            </span>rates.binance = 38.90; // Ejemplo</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('bcv-val').innerText = rates.bcv.toFixed(2);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('binance-val').innerText = rates.binance.toFixed(2);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('datetime').innerText = "Última actualización: " + new Date().toLocaleString();</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>calcular();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} catch (e) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>console.error("Error cargando tasas", e);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function calcular() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const amount = parseFloat(document.getElementById('inputUSD').value) || 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const selectedTasa = document.querySelector('input[name="tasa"]:checked').value;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const rate = rates[selectedTasa];</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const total = amount * rate;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('resultVES').innerText = total.toLocaleString('es-VE', {minimumFractionDigits: 2}) + " Bs";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function copyToClipboard(id) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const text = document.getElementById(id).innerText;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>navigator.clipboard.writeText(text);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>alert("¡Copiado!");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Listener de entrada</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('inputUSD').addEventListener('input', calcular);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Inicio automático</p>
+<p class="p1"><span class="Apple-converted-space">    </span>fetchRates();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Auto-actualizar cada 5 min</p>
+<p class="p1"><span class="Apple-converted-space">    </span>setInterval(fetchRates, 300000);</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
